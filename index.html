@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyGym</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <img src="dumbbell.png" alt="logo">
+    <h1>MyGym</h1>
+  </div>
+
+  <nav id="menu">
+    <ul>
+      <li><a href="#" class="active">Início</a></li>
+      <li><a href="#" onclick="mostrarServicos()">Serviços</a></li>
+      <li><a href="#" onclick="mostrarPlanos()">Planos</a></li>
+      <li><a href="#contact">Contato</a></li>
+    </ul>
+  </nav>
+
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  <a class="join-btn" onclick="joinNow()">Entrar</a>
+</header>
+
+<section class="hero">
+  
+  <!-- CARROSSEL -->
+  <div class="carousel">
+    <img src="gym.jpeg" class="slide active">
+    <img src="gym2.avif" class="slide">
+    <img src="gym3.jpg" class="slide">
+    <img src="gym4.webp" class="slide">
+  </div>
+  
+  <div class="hero-content">
+  <h1>TRANSFORME SEU <span>CORPO</span></h1>
+  <p>O melhor treino da sua vida começa hoje!</p>
+  <a class="start-btn" onclick="startNow()">Começar Agora</a>
+  </div>
+</section>
+
+<section id="services" class="services" >
+
+  <div class="card">
+    <i class="fa-solid fa-dumbbel icon"></i>
+    <h3>Personal Training</h3>
+    <p>Treinos personalizados com profissionais.</p>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-dumbbel icon"></i>
+    <h3>Aulas em grupo</h3>
+    <p>Aulas coletivas para mais motivação.</p>
+  </div>
+
+    <div class="card">
+    <i class=""fa-solid fa-dumbbel icon"></i>
+    <h3>Aberto 24/7</h3>
+    <p>Treine a qualquer hora do dia .</p>
+  </div>
+</section>
+
+<section id="plans" class="services">
+  <div class="card" onclick="planSelect('Básico')">Plano Básico</div>
+  <div class="card" onclick="planSelect('Premium')">Plano Premium</div>
+  <div class="card" onclick="planSelect('Elite')">Plano Elite</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyGym</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
